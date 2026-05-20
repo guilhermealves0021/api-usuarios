@@ -1,6 +1,6 @@
-# 👥 API de Usuários
+# 👥 API de Usuários — Fullstack
 
-API REST completa com frontend para gerenciamento de usuários, desenvolvida para aprendizado de desenvolvimento web fullstack.
+Sistema completo de cadastro de usuários com API REST e interface web, desenvolvido com Node.js, TypeScript, Prisma, MongoDB e React.
 
 ## 🚀 Tecnologias
 
@@ -19,12 +19,28 @@ API REST completa com frontend para gerenciamento de usuários, desenvolvida par
 
 ## ✅ Funcionalidades
 
-- Cadastrar usuários
-- Listar usuários
-- Editar usuários
-- Deletar usuários
-- Validação de formulário
-- Mensagens de erro
+- ✅ Cadastrar usuários
+- ✅ Listar usuários
+- ✅ Editar usuários
+- ✅ Deletar usuários
+- ✅ Seletor de sexo
+- ✅ Validação de formulário com mensagens de erro
+- ✅ Interface responsiva
+
+## 📁 Estrutura do projeto
+
+​```
+api-usuarios/
+├── src/
+│   └── server.ts       ← API principal
+├── prisma/
+│   └── schema.prisma   ← Modelo do banco
+├── prisma.config.ts    ← Configuração do Prisma
+├── frontend/
+│   └── src/
+│       └── App.tsx     ← Interface React
+└── README.md
+​```
 
 ## 🛠️ Como rodar o projeto
 
@@ -34,35 +50,19 @@ API REST completa com frontend para gerenciamento de usuários, desenvolvida par
 
 ### Backend
 
-```bash
-# Entrar na pasta
+​```bash
 cd api-usuarios
-
-# Instalar dependências
 npm install
-
-# Criar arquivo .env com sua URL do MongoDB
-DATABASE_URL="sua_url_aqui"
-
-# Sincronizar banco
-npx prisma db push
-
-# Rodar o servidor
 npm run dev
-```
+​```
 
 ### Frontend
 
-```bash
-# Entrar na pasta
+​```bash
 cd frontend
-
-# Instalar dependências
 npm install
-
-# Rodar o projeto
 npm run dev
-```
+​```
 
 ## 📡 Rotas da API
 
@@ -71,7 +71,7 @@ npm run dev
 | GET | /usuarios | Lista todos os usuários |
 | GET | /usuarios/:id | Busca um usuário |
 | POST | /usuarios | Cria um usuário |
-| PUT | /usuarios/:id | Atualiza um usuário |
+| PUT | /usuarios/:id | Atualiza um usuários |
 | DELETE | /usuarios/:id | Deleta um usuário |
 
 ## 📸 Preview
