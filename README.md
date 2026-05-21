@@ -29,18 +29,16 @@ Sistema completo de cadastro de usuários com API REST e interface web, desenvol
 
 ## 📁 Estrutura do projeto
 
-​```
-api-usuarios/
-├── src/
-│   └── server.ts       ← API principal
-├── prisma/
-│   └── schema.prisma   ← Modelo do banco
-├── prisma.config.ts    ← Configuração do Prisma
-├── frontend/
-│   └── src/
-│       └── App.tsx     ← Interface React
-└── README.md
-​```
+    api-usuarios/
+    ├── src/
+    │   └── server.ts       ← API principal
+    ├── prisma/
+    │   └── schema.prisma   ← Modelo do banco
+    ├── prisma.config.ts    ← Configuração do Prisma
+    ├── frontend/
+    │   └── src/
+    │       └── App.tsx     ← Interface React
+    └── README.md
 
 ## 🛠️ Como rodar o projeto
 
