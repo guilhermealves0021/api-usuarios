@@ -76,6 +76,11 @@ npm run dev
 
 ## 📸 Preview
 
+![API Usuarios](docs/preview_1.png)
+![API Usuarios](docs/preview_2.png)
+![API Usuarios](docs/preview_3.png)
+![API Usuarios](docs/preview_4.png)
+
 > Frontend rodando em `http://localhost:5173`
 > API rodando em `http://localhost:3000`
 
